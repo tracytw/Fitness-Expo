@@ -1,0 +1,22 @@
+{
+  "scheme": "acme",
+  "userInterfaceStyle": "automatic",
+  "orientation": "default",
+  "web": {
+    "output": "static"
+  },
+  "plugins": [
+    [
+      "expo-router",
+      {
+        "origin": "https://n"
+      }
+    ],
+    "expo-secure-store",
+    "expo-web-browser",
+    "expo-font"
+  ],
+  "name": "fitness-expo-0",
+  "slug": "fitness-expo-0",
+  "icon": "./src/fitness-icon/weight-lifting.png"
+}
